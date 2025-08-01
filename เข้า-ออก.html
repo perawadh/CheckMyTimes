@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CheckMyTimes</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <div class="main-header">
+            <h1>ระบบเช็คอินและปฏิทิน</h1>
+            <button id="toggle-view-btn">สลับไปปฏิทิน</button>
+        </div>
+
+        <div id="checkin-view">
+            <h2>ระบบเช็คอิน - เช็คเอาท์</h2>
+            
+            <div class="input-group">
+                <input type="text" id="employee-id" placeholder="รหัสประจำตัวนักศึกษา">
+            </div>
+
+            <div id="status-display">
+                <p>เวลา Check In: <span id="checkin-time">-</span></p>
+                <p>เวลา Check Out: <span id="checkout-time">-</span></p>
+            </div>
+            <div class="button-group">
+                <button id="check-in-btn">Check In</button>
+                <button id="check-out-btn">Check Out</button>
+            </div>
+        </div>
+
+        <div id="calendar-view" style="display: none;">
+            <h2>ปฏิทิน พ.ศ. 2568</h2>
+            <div class="calendar-grid" id="calendar-grid">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
